@@ -84,7 +84,7 @@
 .filters { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .filter { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 20px; border: 2px solid var(--seda-200); border-radius: var(--r-full); font-size: 14px; font-weight: 600; transition: all .25s var(--ease); }
 .filter .dot { width: 10px; height: 10px; border-radius: 50%; }
-.filter:hover { border-color: var(--oranzova-500); }
+.filter:hover { border-color: var(--navy-900); }
 .filter.is-active { background: var(--navy-900); border-color: var(--navy-900); color: var(--bila); height: 48px; padding: 0 24px; font-size: 16px; }
 .month { display: flex; flex-direction: column; gap: 16px; }
 .month-h { display: none; }
@@ -151,7 +151,7 @@
 @media (hover: hover) { .nrow:hover .nrow-d { color: var(--oranzova-500); } }
 @media (hover: hover) { .nrow:hover .nrow-t .t-h3 { color: var(--oranzova-500); } }
 .filter.is-active { height: 40px; padding: 0 20px; font-size: 14px; }
-.filter:not(.is-active):hover { background: var(--oranzova-100); border-color: var(--oranzova-500); }
+.filter:not(.is-active):hover { background: var(--modra-100); border-color: var(--seda-200); }
 .filters-sticky { position: sticky; top: 88px; z-index: 5; background: var(--bila); padding: 16px 0; margin: 0; }
 .nrow-t > * { transition: color .3s var(--ease); }
 @media (hover: hover) { .nrow:hover .nrow-t > * { color: var(--oranzova-500); } }

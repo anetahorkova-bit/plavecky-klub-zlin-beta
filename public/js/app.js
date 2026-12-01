@@ -21,7 +21,7 @@
     navHost.outerHTML = `
     <header class="nav ${isHome ? 'is-home' : 'is-sub'}" id="nav">
       <a class="nav-logo" href="index.html" aria-label="Plavecký klub Zlín, úvod">
-        <img class="logo-light" src="public/images/logo-white.svg" alt="Plavecký klub Zlín"><img class="logo-dark" src="public/images/logo-navy.svg" alt="">
+        <img class="logo-light" src="public/images/logo-white.svg?v=1796119128" alt="Plavecký klub Zlín"><img class="logo-dark" src="public/images/logo-navy.svg?v=1796119128" alt="">
       </a>
       <nav class="nav-menu" aria-label="Hlavní menu">
         <div class="nav-drop">
@@ -56,7 +56,7 @@
     <footer class="footer" id="kontakt">
       <div class="footer-top">
         <div class="footer-brand">
-          <a href="index.html"><img src="public/images/logo-white-footer.svg" alt="Plavecký klub Zlín"></a>
+          <a href="index.html"><img src="public/images/logo-white-footer.svg?v=1796119128" alt="Plavecký klub Zlín"></a>
           <p class="t-telo">Hradská 854<br>760 01 Zlín<br>info@zlinswim.cz</p>
           <div class="footer-social"><a href="#" data-todo aria-label="Instagram"><svg class="icon icon--instagram" aria-hidden="true"><use xlink:href="public/images/sprite.svg#instagram"></use></svg></a><a href="#" data-todo aria-label="Facebook"><svg class="icon icon--facebook" aria-hidden="true"><use xlink:href="public/images/sprite.svg#facebook"></use></svg></a></div>
         </div>

@@ -58,7 +58,7 @@
         <div class="footer-brand">
           <a href="index.html"><img src="public/images/logo-white-footer.svg" alt="Plavecký klub Zlín"></a>
           <p class="t-telo">Hradská 854<br>760 01 Zlín<br>info@zlinswim.cz</p>
-          <div class="footer-social"><a href="#" data-todo aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="#" data-todo aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21h2.9z"/></svg></a></div>
+          <div class="footer-social"><a href="#" data-todo aria-label="Instagram"><svg class="icon icon--instagram" aria-hidden="true"><use xlink:href="public/images/sprite.svg#instagram"></use></svg></a><a href="#" data-todo aria-label="Facebook"><svg class="icon icon--facebook" aria-hidden="true"><use xlink:href="public/images/sprite.svg#facebook"></use></svg></a></div>
         </div>
         <div class="footer-cols">
           <div class="footer-col"><span class="t-eyebrow">Kurzy</span>

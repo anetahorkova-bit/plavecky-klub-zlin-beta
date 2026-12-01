@@ -10,4 +10,4 @@ Použití v HTML (vždy `xlink:href`, ne `href`):
 
     <svg class="icon icon--download" aria-hidden="true"><use xlink:href="public/images/sprite.svg#download"></use></svg>
 
-Symboly: `arrow-chip`, `arrow-right`, `chevron-down`, `download`.
+Symboly: `arrow-chip`, `arrow-right`, `chevron-down`, `download`, `facebook`, `instagram`.

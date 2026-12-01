@@ -10,7 +10,7 @@
 .ok-side a { display: flex; align-items: center; gap: 12px; padding: 24px 16px; border: 0; background: var(--dash) left bottom / 100% 1px no-repeat; font-weight: 600; color: var(--seda-600); position: relative; transition: color .3s var(--ease), padding .35s var(--ease-out); }
 .ok-side a:first-child { background: var(--dash) left top / 100% 1px no-repeat, var(--dash) left bottom / 100% 1px no-repeat; }
 .ok-side a::before { content: ""; position: absolute; left: 0; top: 50%; width: 4px; height: 0; border-radius: 4px; background: var(--oranzova-500); transform: translateY(-50%); transition: height .35s var(--ease-out); }
-.ok-side a:hover { color: var(--navy-900); }
+.ok-side a:hover { color: var(--oranzova-500); }
 .ok-side a.is-active { color: var(--navy-900); padding-left: 24px; }
 .ok-side a.is-active::before { height: 28px; }
 .ok-sections { flex: 1; min-width: 0; max-width: 1104px; display: flex; flex-direction: column; gap: 64px; }
@@ -31,7 +31,7 @@
 .tl-rail { width: 68px; flex: none; position: relative; padding-left: 28px; overflow: hidden; }
 .tl-rail .wave { position: absolute; left: 2px; top: 0; width: 7px; height: 336px; }
 .tl-rail button { display: block; padding: 12px 0; font-size: 16px; font-weight: 600; color: var(--seda-600); transition: color .3s, transform .3s var(--ease-out); }
-.tl-rail button:hover { color: var(--navy-900); transform: translateX(3px); }
+.tl-rail button:hover { color: var(--oranzova-500); transform: translateX(3px); }
 .tl-rail button.on { color: var(--oranzova-500); }
 .tl-content { flex: 1; display: flex; gap: 64px; align-items: center; }
 .tl-year { font-size: clamp(88px, 8vw, 128px); font-weight: 400; line-height: 1.19; color: var(--oranzova-500); width: 4.6ch; flex: none; font-variant-numeric: tabular-nums; }
@@ -78,7 +78,7 @@
 .logos { display: flex; flex-wrap: wrap; gap: 16px; }
 .logo-box { width: 264px; height: 128px; border: 1.5px solid var(--seda-200); border-radius: var(--r-md); display: flex; align-items: center; justify-content: center; background: var(--bila); transition: border-color .3s, background-color .3s, transform .4s var(--ease-out), box-shadow .4s var(--ease-out); }
 .logo-box img { width: 200px; height: 72px; object-fit: contain; filter: grayscale(1); opacity: .75; transition: filter .4s, opacity .4s; }
-.logo-box:hover { border-color: var(--navy-900); }
+.logo-box:hover { border-color: var(--oranzova-500); }
 .logo-box:hover img { filter: none; opacity: 1; }
 
 /* Dokumenty */
@@ -94,11 +94,11 @@
 .doc-group.is-open .doc-body { grid-template-rows: 1fr; }
 .doc-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; padding-bottom: 24px; }
 .doc { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; border-radius: var(--r-sm); background: var(--modra-100); transition: background-color .25s; }
-.doc:hover { background: var(--modra-150); }
+.doc:hover { background: var(--oranzova-100); }
 .doc .meta { display: flex; align-items: center; gap: 12px; }
 .doc .dl { width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--navy-900); display: flex; align-items: center; justify-content: center; transition: background-color .25s, color .25s; }
 .doc .dl::before { content: ""; width: 14px; height: 14px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg preserveAspectRatio='none' overflow='visible' style='display: block%3B' width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E %3Cg id='arrow-up-right'%3E %3Cpath id='Vector' d='M10.0003 15.8919L15.892 10.0003L10.0003 4.10871M15.892 10.0003H4.10874' stroke-width='2' stroke-linecap='round' stroke='black'/%3E %3C/g%3E %3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg preserveAspectRatio='none' overflow='visible' style='display: block%3B' width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E %3Cg id='arrow-up-right'%3E %3Cpath id='Vector' d='M10.0003 15.8919L15.892 10.0003L10.0003 4.10871M15.892 10.0003H4.10874' stroke-width='2' stroke-linecap='round' stroke='black'/%3E %3C/g%3E %3C/svg%3E") center / contain no-repeat; transform: rotate(90deg); }
-.doc:hover .dl { background: var(--modra-150); }
+.doc:hover .dl { background: var(--oranzova-200); }
 
 /* Kontakt */
 .kt-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 0 var(--pad) var(--sec); }
@@ -129,7 +129,7 @@
 /* Klubové rekordy: dlaždice kategorií */
 .rec-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .rec-tile { border-radius: var(--r-lg); padding: 32px; min-height: 260px; display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; background: #fff; border: 1px solid #9ea8bd; border-radius: 16px; color: var(--navy-900); position: relative; transition: border-color .25s, background-color .25s; }
-.rec-tile:hover { border-color: var(--navy-900); background: var(--modra-100); }
+.rec-tile:hover { border-color: var(--oranzova-500); background: var(--oranzova-100); }
 .rec-tile .ilu { height: 110px; width: auto; align-self: flex-start; margin-bottom: auto; transition: transform .6s var(--ease-out); }
 @media (hover: hover) { .rec-tile:hover .ilu { transform: translateX(8px); } }
 @media (max-width: 1023px) { .rec-tiles { gap: 16px; } .rec-tile { min-height: 220px; padding: 24px; } .rec-tile .ilu { height: 88px; } }
@@ -139,12 +139,12 @@
 #kt-map .leaflet-tile-pane { filter: grayscale(1) sepia(.4) hue-rotate(175deg) saturate(2.4) brightness(1.08) contrast(.86); }
 /* Soubor ke stažení podle Figmy (Soubor · Ročenka 2021) */
 .doc { gap: 12px; padding: 16px 20px; border-radius: 16px; background: transparent; border: 1.5px solid #d5deef; transition: border-color .25s, background-color .25s; }
-.doc:hover { background: var(--modra-100); border-color: var(--navy-900); }
+.doc:hover { background: var(--oranzova-100); border-color: var(--oranzova-500); }
 .doc .meta { gap: 12px; }
 .doc .t-telo-s { font-size: 16px; font-weight: 600; color: var(--navy-900); }
 .doc .meta .t-maly, .doc .meta .t-stitek { font-size: 14px; font-weight: 600; color: #4b5f93; text-transform: none; letter-spacing: 0; }
 .doc .dl { width: 44px; height: 44px; flex: none; border: 0; background: #d5deef; color: var(--navy-900); }
 .doc .dl::before { content: none; }
 .doc .dl .icon { width: 14px; height: 14px; }
-.doc:hover .dl { background: #d5deef; }
+.doc:hover .dl { background: var(--oranzova-200); }
 @media (min-width: 1024px) { .wave-up .p-hero-wave { top: -340px; } }

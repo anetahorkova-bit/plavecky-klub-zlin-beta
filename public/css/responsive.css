@@ -258,3 +258,12 @@ img, video, svg { max-width: 100%; }
   .faq-wave { --c: #002F94; background-image: url(../images/vlna-horni-modra.svg), url(../images/vlna-dolni-modra.svg), linear-gradient(#002F94, #002F94); padding-top: calc(var(--vh) + 48px); padding-bottom: calc(var(--vh) + 48px); min-height: 0; }
   .home-join-inner { padding-top: calc(var(--vh) + 48px); padding-bottom: calc(var(--vh) + 48px); }
 }
+
+/* Plavecké kurzy na mobilu: chipy postupují po dráze (přípravka na začátku, vrcholové nejdál) */
+@media (max-width: 760px) {
+  .home-lanes .chip { align-self: flex-start !important; margin-left: 0 !important; }
+  .home-lanes .chip-2 { margin-left: 14px !important; }
+  .home-lanes .chip-3 { margin-left: 28px !important; }
+  .home-lanes .chip-4 { margin-left: 40px !important; }
+  .hl-lane { padding-left: calc(var(--pad) + 24px) !important; }
+}
